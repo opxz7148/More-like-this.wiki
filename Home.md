@@ -10,7 +10,7 @@
 
 [Instruction](https://github.com/opxz7148/More-like-this/wiki/Instruction)
 
-[Diagram]()
+[Diagram](https://github.com/opxz7148/More-like-this/wiki/Diagram)
 
 [Data source]()
 

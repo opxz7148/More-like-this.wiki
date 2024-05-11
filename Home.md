@@ -6,4 +6,6 @@
 
 ## Documentation
 [Development plan](https://github.com/opxz7148/More-like-this/wiki/Development-plan)
+[Instruction](https://github.com/opxz7148/More-like-this/wiki/Instruction)
+[Diagram]()
 
